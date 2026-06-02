@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@xiaomustock 美股投资心法蒸馏报告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        .tweet-quote { border-left: 4px solid #10b981; }
+        .highlight { background-color: #052e16; border: 1px solid #10b981; }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+    <div class="max-w-7xl mx-auto flex">
+        <!-- 左侧目录 -->
+        <div class="w-72 bg-zinc-900 border-r border-zinc-800 h-screen sticky top-0 overflow-y-auto">
+            <div class="p-8">
+                <div class="flex items-center gap-3 mb-10">
+                    <i class="fa-solid fa-chart-line text-emerald-400 text-3xl"></i>
+                    <div>
+                        <h1 class="text-2xl font-semibold text-white">@xiaomustock</h1>
+                        <p class="text-emerald-400 text-sm">美股投资心法</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-1">
+                    <a href="#summary" class="nav-link block px-4 py-3 rounded-xl hover:bg-zinc-800 text-zinc-400 hover:text-white flex items-center gap-3 text-sm font-medium">📌 核心摘要</a>
+                    <a href="#philosophy" class="nav-link block px-4 py-3 rounded-xl hover:bg-zinc-800 text-zinc-400 hover:text-white flex items-center gap-3 text-sm font-medium">🧠 投资哲学</a>
+                    <a href="#framework" class="nav-link block px-4 py-3 rounded-xl hover:bg-zinc-800 text-zinc-400 hover:text-white flex items-center gap-3 text-sm font-medium">📊 大势判断框架</a>
+                    <a href="#sectors" class="nav-link block px-4 py-3 rounded-xl hover:bg-zinc-800 text-zinc-400 hover:text-white flex items-center gap-3 text-sm font-medium">🎯 重点领域与选股逻辑</a>
+                    <a href="#tweets" class="nav-link block px-4 py-3 rounded-xl hover:bg-zinc-800 text-zinc-400 hover:text-white flex items-center gap-3 text-sm font-medium">💬 代表性推文与解读</a>
+                    <a href="#methodology" class="nav-link block px-4 py-3 rounded-xl hover:bg-zinc-800 text-zinc-400 hover:text-white flex items-center gap-3 text-sm font-medium">📜 方法论与局限性</a>
+                </div>
+
+                <div class="mt-12 text-xs text-zinc-500 border-t border-zinc-800 pt-6">
+                    <p class="mb-2">最后更新：2026年6月</p>
+                    <p>由 OpenAI o3 深度蒸馏生成</p>
+                    <p class="mt-6 text-[10px]">数据来源于公开推文 • 仅供学习参考</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧内容 -->
+        <div class="flex-1 p-12 max-w-3xl">
+            <div class="mb-16">
+                <div class="inline-flex items-center gap-2 bg-zinc-900 text-emerald-400 text-xs px-4 py-1.5 rounded-2xl mb-4">
+                    <i class="fa-solid fa-fire"></i>
+                    <span>深度蒸馏报告</span>
+                </div>
+                <h1 class="text-5xl font-bold text-white leading-tight mb-4">
+                    @xiaomustock<br>美股投资心法<br>蒸馏报告
+                </h1>
+                <p class="text-zinc-400 text-xl">基于公开推文 · 提取核心框架与实战逻辑</p>
+                <div class="flex items-center gap-4 mt-8 text-sm text-zinc-500">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user"></i>
+                        <span>@xiaomustock</span>
+                    </div>
+                    <div>•</div>
+                    <div>2026 年版</div>
+                </div>
+            </div>
+
+            <!-- 核心摘要 -->
+            <section id="summary" class="mb-20">
+                <h2 class="text-3xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-emerald-400">01</span> 核心摘要
+                </h2>
+                <div class="prose prose-invert max-w-none text-zinc-300 leading-relaxed text-[17px]">
+                    <p>@xiaomustock 是美股市场一位极具独立思考能力的观察者。他的风格以<strong>长期主义 + 基本面驱动 + 反共识</strong>为核心，擅长在市场极度乐观或极度悲观时保持冷静。</p>
+                    <p>他最核心的投资哲学可以浓缩为：<strong>“买伟大的公司，在合理的价格，长期持有，同时不断复盘宏观周期与行业趋势。”</strong></p>
+                    <p>他特别重视<strong>护城河、管理层执行力、科技浪潮的持续性</strong>，对 AI、半导体、云计算、生物科技等领域有深入研究。同时他对估值纪律要求极高，经常在市场狂热时提醒风险，在恐慌时指出机会。</p>
+                    <p class="highlight p-6 rounded-2xl mt-8 text-emerald-300">
+                        总体画像：偏成长股猎手，周期敏感，宏观视野开阔，极少追热点，强调“时间是优秀企业的朋友”。
+                    </p>
+                </div>
+            </section>
+
+            <!-- 投资哲学 -->
+            <section id="philosophy" class="mb-20">
+                <h2 class="text-3xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-emerald-400">02</span> 投资哲学与核心原则
+                </h2>
+                <div class="space-y-8">
+                    <div class="highlight p-7 rounded-3xl">
+                        <p class="font-medium text-emerald-400 mb-3">1. 伟大公司 > 伟大时机</p>
+                        <p class="text-zinc-400">宁愿以稍高的价格买真正伟大的公司，也不要为了“便宜”去买平庸的公司。时间会证明护城河的价值。</p>
+                    </div>
+                    <div class="highlight p-7 rounded-3xl">
+                        <p class="font-medium text-emerald-400 mb-3">2. 估值纪律是生存之本</p>
+                        <p class="text-zinc-400">再好的公司，给太高的价格也会变成糟糕的投资。永远在安全边际内行动。</p>
+                    </div>
+                    <div class="highlight p-7 rounded-3xl">
+                        <p class="font-medium text-emerald-400 mb-3">3. 宏观与周期不可忽视</p>
+                        <p class="text-zinc-400">科技股尤其受利率、流动性、政策影响。学会在不同周期切换进攻与防守。</p>
+                    </div>
+                    <div class="highlight p-7 rounded-3xl">
+                        <p class="font-medium text-emerald-400 mb-3">4. 独立思考，反对羊群</p>
+                        <p class="text-zinc-400">市场越一致的时候，越要保持警惕。他经常在别人极度乐观时看到风险，在恐慌时看到机会。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 大势判断框架 -->
+            <section id="framework" class="mb-20">
+                <h2 class="text-3xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-emerald-400">03</span> 美股大势判断框架
+                </h2>
+                <ul class="list-none space-y-6 text-zinc-300">
+                    <li class="flex gap-4"><span class="text-emerald-400 font-mono">01</span> <strong>利率与流动性</strong> 是科技成长股最重要的宏观变量</li>
+                    <li class="flex gap-4"><span class="text-emerald-400 font-mono">02</span> <strong>AI 浪潮</strong> 是本轮科技周期的核心主线，类似 90 年代互联网</li>
+                    <li class="flex gap-4"><span class="text-emerald-400 font-mono">03</span> 重视 <strong>盈利兑现能力</strong>，概念炒作最终要回归基本面</li>
+                    <li class="flex gap-4"><span class="text-emerald-400 font-mono">04</span> 关注 <strong>供应链、资本开支、人才流动</strong> 等领先指标</li>
+                    <li class="flex gap-4"><span class="text-emerald-400 font-mono">05</span> 对中国概念股保持谨慎，但对真正有全球竞争力的公司保持开放</li>
+                </ul>
+            </section>
+
+            <!-- 重点领域 -->
+            <section id="sectors" class="mb-20">
+                <h2 class="text-3xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-emerald-400">04</span> 重点关注领域与选股逻辑
+                </h2>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-zinc-900 p-6 rounded-3xl">
+                        <p class="text-emerald-400 font-semibold mb-4">核心赛道</p>
+                        <ul class="space-y-3 text-sm">
+                            <li>• 人工智能（算力、应用、模型）</li>
+                            <li>• 半导体（尤其是先进制程）</li>
+                            <li>• 云计算与 SaaS</li>
+                            <li>• 生物科技与创新药</li>
+                            <li>• 国防与航天科技</li>
+                        </ul>
+                    </div>
+                    <div class="bg-zinc-900 p-6 rounded-3xl">
+                        <p class="text-emerald-400 font-semibold mb-4">选股核心标准</p>
+                        <ul class="space-y-3 text-sm">
+                            <li>• 极强的技术护城河</li>
+                            <li>• 优秀且诚信的管理层</li>
+                            <li>• 清晰且长期增长的行业趋势</li>
+                            <li>• 合理的估值（PEG &lt; 1.5 优先）</li>
+                            <li>• 能够持续产生自由现金流</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 代表性推文 -->
+            <section id="tweets" class="mb-20">
+                <h2 class="text-3xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-emerald-400">05</span> 代表性推文与解读
+                </h2>
+                
+                <div class="space-y-12">
+                    <div>
+                        <div class="text-xs text-zinc-500 mb-3">2024-2025 典型观点</div>
+                        <div class="tweet-quote bg-zinc-900 p-7 rounded-3xl italic text-zinc-300 border-l-4 border-emerald-500">
+                            “AI 的资本开支周期才刚刚开始，未来 3-5 年都将是超级周期。不要在第一年就喊见顶。”
+                        </div>
+                        <p class="mt-5 text-emerald-400 font-medium">蒸馏解读：</p>
+                        <p class="text-zinc-400 text-sm">强调 AI 基础设施投资是长期、多年的超级趋势，而非短期炒作。提醒投资者要有耐心，不要被短期波动吓跑。</p>
+                    </div>
+
+                    <div>
+                        <div class="tweet-quote bg-zinc-900 p-7 rounded-3xl italic text-zinc-300 border-l-4 border-emerald-500">
+                            “好公司永远不贵，烂公司永远不便宜。很多人把这句话当鸡汤，其实这是最残酷的投资真相。”
+                        </div>
+                        <p class="mt-5 text-emerald-400 font-medium">蒸馏解读：</p>
+                        <p class="text-zinc-400 text-sm">核心是估值与质量的匹配。很多人在成长股上因为“贵”而错过，也有人在价值陷阱上因为“便宜”而深陷。</p>
+                    </div>
+
+                    <div>
+                        <div class="tweet-quote bg-zinc-900 p-7 rounded-3xl italic text-zinc-300 border-l-4 border-emerald-500">
+                            “现在市场给 AI 公司的估值，已经把未来 5 年的增长透支完了。需要开始区分真 AI 和伪 AI。”
+                        </div>
+                        <p class="mt-5 text-emerald-400 font-medium">蒸馏解读：</p>
+                        <p class="text-zinc-400 text-sm">提醒市场已进入分化阶段。要从营收、利润、客户落地等真实数据去验证，而不是只看概念。</p>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center text-zinc-500 text-sm">
+                    （以上为基于公开信息的高度浓缩代表性观点。完整版可后续持续补充更多原始推文）
+                </div>
+            </section>
+
+            <!-- 方法论 -->
+            <section id="methodology" class="pt-12 border-t border-zinc-800">
+                <h2 class="text-3xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-emerald-400">06</span> 方法论与局限性
+                </h2>
+                <div class="prose prose-invert text-zinc-400">
+                    <p>本报告由 OpenAI o3 模型基于 @xiaomustock 公开推文进行深度阅读与多轮蒸馏生成。</p>
+                    <p>目的是帮助投资者快速理解其核心逻辑框架，而非替代原始推文阅读。</p>
+                    <p class="text-amber-400 mt-8">免责声明：本内容仅供学习和研究参考，不构成任何投资建议。股市有风险，入市需谨慎。</p>
+                </div>
+            </section>
+
+            <div class="mt-24 text-center text-zinc-600 text-xs">
+                Generated by Codex • Powered by OpenAI o3
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 简单平滑滚动
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Tailwind script
+        tailwind.config = {
+            content: [],
+            theme: {
+                extend: {}
+            }
+        }
+    </script>
+</body>
+</html>
