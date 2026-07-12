@@ -1,0 +1,129 @@
+http://217.116.171.250 {
+	encode zstd gzip
+	header Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+
+	redir /1 /1/ 308
+	redir /2 /2/ 308
+	redir /3 /3/ 308
+
+	@legacySite3Api {
+		path /api/*
+		header_regexp Referer ^https?://[^/]+/3(/|$)
+	}
+	handle @legacySite3Api {
+		reverse_proxy 127.0.0.1:18083 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	@legacySite2Api {
+		path /api/*
+		header_regexp Referer ^https?://[^/]+/2(/|$)
+	}
+	handle @legacySite2Api {
+		reverse_proxy 127.0.0.1:18082 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	@legacySite1Api {
+		path /api/*
+		header_regexp Referer ^https?://[^/]+/1(/|$)
+	}
+	handle @legacySite1Api {
+		reverse_proxy 127.0.0.1:18081 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle_path /1/* {
+		reverse_proxy 127.0.0.1:18081 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle_path /2/* {
+		reverse_proxy 127.0.0.1:18082 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle_path /3/* {
+		reverse_proxy 127.0.0.1:18083 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	redir /world-cup-upsets /world-cup-upsets/ 308
+
+	handle_path /world-cup-upsets/* {
+		root * /var/www/world-cup-upsets
+		file_server
+	}
+
+	redir /us-stocks /us-stocks/ 308
+
+	handle_path /us-stocks/* {
+		root * /var/www/us-stock-tweets-learning
+		file_server
+	}
+
+	redir /us-stocks-agent /us-stocks-agent/ 308
+
+	handle /us-stocks-agent/api/* {
+		uri strip_prefix /us-stocks-agent
+		reverse_proxy 127.0.0.1:18117 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle_path /us-stocks-agent/* {
+		root * /var/www/us-stock-agent
+		file_server
+	}
+
+	redir /robinhood-radar /robinhood-radar/ 308
+
+	handle /robinhood-radar/api/robinhood/* {
+		uri strip_prefix /robinhood-radar
+		reverse_proxy 127.0.0.1:18118 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle_path /robinhood-radar/* {
+		reverse_proxy 127.0.0.1:18118 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle /api/* {
+		reverse_proxy 127.0.0.1:4187 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle /assets/* {
+		reverse_proxy 127.0.0.1:4187 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:4187 {
+			header_up X-Forwarded-Proto {scheme}
+			header_up Host {host}
+		}
+	}
+}

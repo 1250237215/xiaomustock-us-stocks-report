@@ -1,1 +1,12 @@
 .worktrees/
+backend/node_modules/
+backend/dist/
+backend/data/
+backend/.env
+
+# Node and local Robinhood analysis artifacts
+node_modules/
+debot-signal-monitor/data/
+debot-signal-monitor/output/playwright/
+debot-signal-monitor/.playwright-cli/
+debot-signal-monitor/dist/
